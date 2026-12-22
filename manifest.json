@@ -1,0 +1,25 @@
+{
+  "app": "Outfit",
+  "style": "Editorial Atelier",
+  "version": 1797926670,
+  "generatedAt": "2026-12-22T08:04:30.811Z",
+  "commit": "cbfe8dc7c37b679bbec11ce8967b013c5a7648ce",
+  "fileCount": 18,
+  "totalBytes": 8730995,
+  "images": [
+    "images/beige-jacket.jpg",
+    "images/black-derby.jpg",
+    "images/blue-shirt.jpg",
+    "images/brown-loafers.jpg",
+    "images/brown-trousers.jpg",
+    "images/caramel-bag.jpg",
+    "images/charcoal-trousers.jpg",
+    "images/charcoal-vest.jpg",
+    "images/cream-sneakers.jpg",
+    "images/insp-earth-tone.jpg",
+    "images/insp-smart-casual.jpg",
+    "images/ivory-tee.jpg",
+    "images/olive-coat.jpg",
+    "images/wear-saturday-cafe.jpg"
+  ]
+}
